@@ -1,8 +1,16 @@
 # Changelog
 
+[Français](CHANGELOG.fr.md)
+
 All notable changes to `phil/profile-secure-input` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
+
+## 0.1.3-alpha - 2026-11-29
+
+### Changed
+
+- It follows `phil/rate-limit-bundle` 0.2, whose controllers carry Symfony's own `#[RateLimit]`.
 
 ## 0.1.2-alpha - 2026-11-24
 
