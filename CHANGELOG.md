@@ -6,6 +6,23 @@ All notable changes to `phil/profile-secure-input` will be documented in this fi
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.1.4-alpha - 2026-12-01
+
+### Changed
+
+- It follows `phil/url-bundle` 0.2, the minor version published on 2026-12-01, instead of 0.1.
+
+### Security
+
+- Requires `phil/safe-http` 0.2.5-alpha, which refuses a redirect from HTTPS to HTTP and keeps the secrets of an address
+  out of its error messages, and no longer accepts the vulnerable versions of its own dependencies; earlier versions are
+  no longer accepted.
+- Requires `phil/spam-protection-bundle` 0.3.2-alpha, which keeps the nonce of a token out of its lock and cache keys
+  and derives the key of the counts per client by HKDF, and no longer accepts the vulnerable versions of its own
+  dependencies; earlier versions are no longer accepted.
+- Requires `phil/upload-scan-bundle` 0.1.3-alpha, which compares the quarantine with `public/` once their links are
+  followed and conflicts with an EasyAdmin open to GHSA-f7rw-7wx5-3c54; earlier versions are no longer accepted.
+
 ## 0.1.3-alpha - 2026-11-29
 
 ### Changed
