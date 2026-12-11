@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=7fe848cdde3bbc2ca9420553606ab0c41965a3f24a61bd988bcb9a7bc15b6204 -->
+<!-- phil-dev source-sha256=539542885451c932c0c0036573ca1ee48909629239980ee116b19afcb8117438 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -7,9 +7,17 @@ Tous les changements notables de `phil/profile-secure-input` sont consignés dan
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
 
-## Non publié
+## 0.1.5-alpha - 2026-12-11
 
-La prochaine version est la 0.1.4-alpha.
+### Modifié
+
+- Exige `phil/safe-http` 0.3.0-alpha, publiée en même temps que cette version ; les versions antérieures ne sont plus
+  acceptées.
+- Accepte `phil/rate-limit-bundle` 0.3, la version mineure qu'ouvre sa branche principale, ainsi que 0.2.
+- Accepte `phil/safe-http` 0.4, la version mineure qu'ouvre sa branche principale, en plus de la 0.3.
+- Accepte `phil/spam-protection-bundle` 0.4, publiée en même temps que cette version, en plus de la 0.3.
+
+## 0.1.4-alpha - 2026-12-01
 
 ### Modifié
 
@@ -25,6 +33,12 @@ La prochaine version est la 0.1.4-alpha.
   dépendances ; les versions antérieures ne sont plus acceptées.
 - Exige `phil/upload-scan-bundle` 0.1.3-alpha, qui compare la quarantaine à `public/` une fois leurs liens suivis et
   entre en conflit avec un EasyAdmin exposé à GHSA-f7rw-7wx5-3c54 ; les versions antérieures ne sont plus acceptées.
+
+## 0.1.3-alpha - 2026-11-29
+
+### Modifié
+
+- Il suit `phil/rate-limit-bundle` 0.2, dont les contrôleurs portent le `#[RateLimit]` de Symfony lui-même.
 
 ## 0.1.2-alpha - 2026-11-24
 
