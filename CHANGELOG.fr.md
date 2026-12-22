@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=e550a42fe1e40aca98f425377801f1f674215c314f37bb16e1bd18d2037ce66e -->
+<!-- phil-dev source-sha256=6ac51b47f4305e201b36a14b9f6043b217fdb18ca2d1bd69da14d6f65d050d24 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,19 @@
 Tous les changements notables de `phil/profile-secure-input` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.8-alpha - 2026-12-22
+
+### Sécurité
+
+- Exige `phil/rate-limit-bundle` 0.3.3-alpha, son dernier correctif de sécurité ; les versions antérieures ne sont plus
+  acceptées.
+- Exige `phil/upload-scan-bundle` 0.2.3-alpha, son dernier correctif de sécurité ; les versions antérieures ne sont plus
+  acceptées.
+- Exige `phil/url-bundle` 0.4.0-alpha, son dernier correctif de sécurité ; les versions antérieures ne sont plus
+  acceptées.
+- Exige `phil/spam-protection-bundle` 0.4.3-alpha, son dernier correctif de sécurité ; les versions antérieures ne sont
+  plus acceptées.
 
 ## 0.1.7-alpha - 2026-12-18
 
